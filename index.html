@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vighnesh Bairy | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 9%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(15,23,42,.8);
+backdrop-filter:blur(15px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#38bdf8;
+}
+
+nav ul{
+display:flex;
+gap:35px;
+list-style:none;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#38bdf8;
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:120px 9%;
+gap:50px;
+}
+
+.hero-content{
+max-width:650px;
+}
+
+.hero-content h3{
+font-size:28px;
+color:#38bdf8;
+}
+
+.hero-content h1{
+font-size:65px;
+margin:15px 0;
+}
+
+.hero-content h2{
+font-size:32px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+line-height:1.8;
+font-size:17px;
+color:#cbd5e1;
+}
+
+.highlight{
+color:#38bdf8;
+}
+
+.buttons{
+margin-top:35px;
+display:flex;
+gap:20px;
+}
+
+.btn{
+padding:14px 32px;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+transition:.4s;
+}
+
+.primary{
+background:#38bdf8;
+color:black;
+}
+
+.primary:hover{
+transform:translateY(-5px);
+box-shadow:0 0 20px #38bdf8;
+}
+
+.secondary{
+border:2px solid #38bdf8;
+color:#38bdf8;
+}
+
+.secondary:hover{
+background:#38bdf8;
+color:black;
+}
+
+.hero-image{
+width:370px;
+height:370px;
+border-radius:50%;
+background:linear-gradient(135deg,#38bdf8,#7c3aed);
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:130px;
+font-weight:700;
+box-shadow:0 0 40px rgba(56,189,248,.4);
+animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-20px);}
+100%{transform:translateY(0);}
+}
+
+/* ABOUT */
+
+section{
+padding:100px 9%;
+}
+
+.section-title{
+font-size:42px;
+text-align:center;
+margin-bottom:70px;
+color:#38bdf8;
+}
+
+.about-container{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+.card{
+background:rgba(255,255,255,.06);
+backdrop-filter:blur(18px);
+border:1px solid rgba(255,255,255,.1);
+padding:35px;
+border-radius:25px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px rgba(56,189,248,.25);
+}
+
+.card h3{
+margin-bottom:20px;
+font-size:28px;
+color:#38bdf8;
+}
+
+.card p{
+line-height:1.8;
+color:#cbd5e1;
+}
+
+/* SKILLS */
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.skill-box{
+margin-bottom:20px;
+}
+
+.skill-title{
+display:flex;
+justify-content:space-between;
+margin-bottom:8px;
+}
+
+.progress{
+height:12px;
+background:#1e293b;
+border-radius:30px;
+overflow:hidden;
+}
+
+.progress-bar{
+height:100%;
+background:linear-gradient(90deg,#38bdf8,#7c3aed);
+border-radius:30px;
+}
+
+.html{width:90%;}
+.css{width:85%;}
+.java{width:80%;}
+.python{width:75%;}
+.mysql{width:80%;}
+.git{width:70%;}
+
+/* Responsive */
+
+@media(max-width:980px){
+
+.hero{
+flex-direction:column-reverse;
+text-align:center;
+}
+
+.about-container{
+grid-template-columns:1fr;
+}
+
+nav{
+padding:20px 5%;
+}
+
+.hero-content h1{
+font-size:48px;
+}
+
+.hero-image{
+width:280px;
+height:280px;
+font-size:90px;
+}
+
+.buttons{
+justify-content:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">Vighnesh.</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h3>Hello, I'm</h3>
+
+<h1>Vighnesh Bairy</h1>
+
+<h2>MCA Student | <span class="highlight" id="typing"></span></h2>
+
+<p>
+Passionate MCA student from NMAM Institute of Technology, Nitte.
+Interested in software development, problem solving, web technologies,
+and building modern digital solutions.
+</p>
+
+<div class="buttons">
+
+<a href="#" class="btn primary">
+Download Resume
+</a>
+
+<a href="#contact" class="btn secondary">
+Contact Me
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+VB
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="about-container">
+
+<div class="card">
+
+<h3>Who Am I?</h3>
+
+<p>
+I am <b>Vighnesh Bairy</b>, an MCA student at
+NMAM Institute of Technology, Nitte.
+
+I enjoy creating web applications,
+learning programming technologies,
+and developing innovative solutions.
+
+I am continuously improving my technical
+skills to prepare for software development
+roles and placement opportunities.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Education</h3>
+
+<p>
+
+<b>Master of Computer Applications (MCA)</b>
+
+<br><br>
+
+NMAM Institute of Technology,
+Nitte University
+
+<br><br>
+
+2024 — 2026 (Pursuing)
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2 class="section-title">
+Technical Skills
+</h2>
+
+<div class="skills-grid">
+
+<div class="card">
+
+<div class="skill-box">
+
+<div class="skill-title">
+<span>HTML</span>
+<span>90%</span>
+</div>
+
+<div class="progress">
+<div class="progress-bar html"></div>
+</div>
+
+</div>
+
+<div class="skill-box">
+
+<div class="skill-title">
+<span>CSS</span>
+<span>85%</span>
+</div>
+
+<div class="progress">
+<div class="progress-bar css"></div>
+</div>
+
+</div>
+
+<div class="skill-box">
+
+<div class="skill-title">
+<span>Java</span>
+<span>80%</span>
+</div>
+
+<div class="progress">
+<div class="progress-bar java"></div>
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="skill-box">
+
+<div class="skill-title">
+<span>Python</span>
+<span>75%</span>
+</div>
+
+<div class="progress">
+<div class="progress-bar python"></div>
+</div>
+
+</div>
+
+<div class="skill-box">
+
+<div class="skill-title">
+<span>MySQL</span>
+<span>80%</span>
+</div>
+
+<div class="progress">
+<div class="progress-bar mysql"></div>
+</div>
+
+</div>
+
+<div class="skill-box">
+
+<div class="skill-title">
+<span>Git / VS Code</span>
+<span>70%</span>
+</div>
+
+<div class="progress">
+<div class="progress-bar git"></div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2 class="section-title">
+Projects
+</h2>
+
+<div class="skills-grid">
+
+<div class="card">
+
+<h3>
+Electronic Musical Instrument Simulation
+</h3>
+
+<p>
+
+Built a web-based electronic musical
+instrument simulator using HTML, CSS,
+JavaScript, Angular, and React.
+
+Simulated piano, drums, and guitar
+sound effects with interactive UI.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>
+Face Recognition Attendance System
+</h3>
+
+<p>
+
+Developed an attendance system using
+face recognition technology to automate
+student attendance tracking.
+
+Focused on accuracy, security,
+and real-time identification.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>
+Expense Tracker
+</h3>
+
+<p>
+
+Created an expense tracking system
+to manage income and expenses.
+
+Implemented clean UI, financial
+tracking features, and data organization.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="section-title">
+Contact Me
+</h2>
+
+<div class="about-container">
+
+<div class="card">
+
+<h3>
+Get In Touch
+</h3>
+
+<p>
+
+📧 Email:
+<br><br>
+
+vighneshbairy@gmail.com
+
+<br><br>
+
+🎓 NMAM Institute of Technology,
+Nitte
+
+<br><br>
+
+Open to internships,
+software development roles,
+and placement opportunities.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<form>
+
+<input type="text"
+placeholder="Your Name"
+required
+style="width:100%;
+padding:15px;
+margin-bottom:20px;
+border:none;
+border-radius:12px;
+background:#1e293b;
+color:white;">
+
+<input type="email"
+placeholder="Your Email"
+required
+style="width:100%;
+padding:15px;
+margin-bottom:20px;
+border:none;
+border-radius:12px;
+background:#1e293b;
+color:white;">
+
+<textarea
+rows="6"
+placeholder="Your Message"
+required
+style="width:100%;
+padding:15px;
+border:none;
+border-radius:12px;
+background:#1e293b;
+color:white;"></textarea>
+
+<br><br>
+
+<button class="btn primary"
+type="submit">
+
+Send Message
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer style="
+padding:35px;
+text-align:center;
+background:#08111f;
+margin-top:60px;">
+
+<p>
+
+© 2026 Vighnesh Bairy |
+Modern Developer Portfolio
+
+</p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+const words = [
+"Software Developer",
+"Web Developer",
+"Problem Solver",
+"MCA Student"
+];
+
+let wordIndex = 0;
+let charIndex = 0;
+
+const typing =
+document.getElementById("typing");
+
+function typeEffect(){
+
+if(charIndex <
+words[wordIndex].length){
+
+typing.textContent +=
+words[wordIndex].charAt(charIndex);
+
+charIndex++;
+
+setTimeout(typeEffect,100);
+
+}
+
+else{
+
+setTimeout(eraseEffect,1500);
+
+}
+
+}
+
+function eraseEffect(){
+
+if(charIndex > 0){
+
+typing.textContent =
+words[wordIndex].substring(
+0,
+charIndex-1
+);
+
+charIndex--;
+
+setTimeout(eraseEffect,60);
+
+}
+
+else{
+
+wordIndex++;
+
+if(wordIndex >= words.length){
+
+wordIndex = 0;
+
+}
+
+setTimeout(typeEffect,400);
+
+}
+
+}
+
+typeEffect();
+
+</script>
+
+</body>
+</html>
